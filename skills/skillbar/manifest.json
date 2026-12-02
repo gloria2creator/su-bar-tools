@@ -1,0 +1,20 @@
+{
+  "code": "skillbar",
+  "version": "1.0.7",
+  "type": "skill",
+  "displayName": "SkillBar · 生产级 Skill 调优官",
+  "description": "发技能平台或 GitHub 前先过一遍 Bar：对齐 agentskills.io（Anthropic/OpenAI Codex/Google Gemini CLI 通用规范），本地读取并按用户指定目录写入（首次写入前确认路径、不得覆盖既有文件），自动完成中英文双语 100 分工程就绪度体检（三类形态自动分诊 + 断链/残留/预算/安全 4 道红线 + 跨端规范/参数漂移/静默吞错/有界执行/反空壳预警 + 批量触发词冲突检测），并离线生成 3 题无泄题冷启动手动盲测包；纯静态封顶 A+，传 --eval-receipt 校验已填得分（>=12/15）但脚本不自动重跑模型。",
+  "changelog": "修复 1.0.6 两项 S7 细节校验：1) scripts/check_upgrade_run.py JSON 分支通过 object_pairs_hook 严格拒绝重复键，并强制校验四项门禁均包含有效 penalty（非负整数）与 issues（列表）；2) scripts/audit_skill.py 对评分单元格改用完整匹配（fullmatch），严格确认分母为整数 5、分子在 0–5 内且无多余文本或小数分母。",
+  "examplePrompts": [
+    "帮我用 SkillBar 体检一下我写的这个 Skill 目录，看看过 Bar 了没有、有哪些扣分项和红线风险",
+    "帮我批量扫描我本地的整个 skills 文件夹，出个工程就绪度排行榜并查查有没有互相抢触发的 Skill",
+    "帮我把这个换新窗口老翻车的草稿 Skill 按五步流水线调优到 90 分以上，并生成一份冷启动盲测包"
+  ],
+  "itCanHelpYou": [
+    "对齐 agentskills.io（Anthropic / OpenAI Codex / Google Gemini CLI 通用规范），本地读取并按用户指定目录写入（首次写入前确认路径、绝不覆盖既有文件），自动分诊 Skill 形态并给出 100 分工程就绪度诊断（纯静态封顶 A+，传回执校验已填得分且不自动重跑模型）",
+    "发布前一键排查 4 道硬红线与跨端规范预警：本地断链、目录残留、Token 与 1024 字描述预算、安全合规（前 30 份文档/脚本，AST 覆盖 Python）以及规范字段/正斜杠兼容、静默吞错、无界遍历、按脚本 CLI 参数漂移与反空壳灌水",
+    "本地读取并扫描整个技能库，输出排行榜并抓出触发描述高度重叠、容易互相抢触发的 Skill 对",
+    "纯离线零依赖按用户指定目录独占写入 3 题无泄题冷启动手动盲测包与 15 分三维验收表，配合 5 步流水线与四红线终段 Gate 完成调优闭环"
+  ],
+  "dependsOn": []
+}
