@@ -1,3 +1,12 @@
+# SU Bar Tools
+
+Bar: checkup bench and the standard line. Pass the bar, or not.
+
+- SkillBar: single-skill checkup, see skillbar/ and below.
+- TeamBar: team/org checkup, see teambar/ (org-audit skill placeholder).
+
+---
+
 # SkillBar · 生产级 Skill 调优官
 
 > **你的 Skill 过 Bar 了吗？**
